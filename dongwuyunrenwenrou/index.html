@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动物与女人_野生动物守护者_人与动物共生</title>
+<meta name="description" content="动物与女人：野栖计划记录女性与野生动物的相处故事，提供救助指南、观察笔记、公益行动与自然教育课程，传递温柔而坚定的共生力量。">
+<meta name="theme-color" content="#1d3b4a">
+<link rel="canonical" href="https://www.yexi-animal-woman.example/">
+<meta property="og:title" content="动物与女人_野生动物守护者_人与动物共生">
+<meta property="og:description" content="动物与女人：野栖计划记录女性与野生动物的相处故事，提供救助指南、观察笔记、公益行动与自然教育课程。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1d3b4a;
+  --brand-2:#2f7285;
+  --accent:#c86b3c;
+  --accent-soft:#f6e3d5;
+  --ink:#17232a;
+  --ink-2:#43565f;
+  --line:#d8e3e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,35,42,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.94rem,.9rem + .3vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem);}
+h3{font-size:clamp(1.05rem,.98rem + .5vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.15rem;color:var(--brand);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.12em;}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  padding:.5rem .9rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--accent);}
+.main-nav{width:100%;display:none;}
+.main-nav.open{display:block;}
+.main-nav ul{list-style:none;margin:.6rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem;}
+.main-nav a{display:block;padding:.55rem .8rem;border-radius:10px;font-weight:600;color:var(--ink);}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.header-cta{
+  display:inline-block;background:var(--accent);color:#fff;font-weight:700;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;
+}
+.header-cta:hover{background:#a9562c;color:#fff;text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;color:#eef6f8;overflow:hidden;
+  background:linear-gradient(115deg,#12303c 0%,#1d3b4a 45%,#26596b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://picsum.photos/id/237/1400/800") center/cover no-repeat;
+  opacity:.28;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,6vw,5rem) 0;display:grid;gap:2rem;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.hero h1{color:#fff;}
+.hero h1 em{font-style:normal;color:#ffd9bd;}
+.hero-lead{font-size:1.05rem;max-width:56ch;color:#d8e8ee;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#a9562c;color:#fff;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem;max-width:640px;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.9rem 1rem;}
+.stat b{display:block;font-size:clamp(1.2rem,1rem + 1vw,1.7rem);color:#fff;}
+.stat span{font-size:.8rem;color:#cfe2e9;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:72ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);}
+.tint{background:#eaf3f5;}
+.tint-alt{background:linear-gradient(180deg,#ffffff,#f0f7f8);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card figure{margin:0;overflow:hidden;background:#dfeaee;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--accent-soft);color:#8c4a22;padding:.16rem .6rem;border-radius:999px;align-self:flex-start;
+}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6a7d86;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding:0 1.1rem 1.1rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;
+  font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.liked{background:#fdece4;border-color:#e0a27e;color:#a1451c;}
+.mini.saved{background:#e6f2f5;border-color:#89b8c6;color:#1d5468;}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:2px solid rgba(47,114,133,.25);outline-offset:1px;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{display:none;padding:1rem 1.2rem;border-radius:12px;background:#fff4ec;border:1px solid #f0c9ae;color:#8c4a22;font-weight:600;}
+.empty-note.show{display:block;}
+
+/* feature list */
+.feature-grid{display:grid;gap:1.4rem;grid-template-columns:1fr;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:grid;gap:.8rem;grid-template-columns:44px 1fr;align-items:start;
+}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e7f2f5,#d2e6ec);color:var(--brand);font-size:1.15rem;font-weight:800;
+}
+.feature h3{margin-bottom:.3rem;}
+.feature p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),#cfe1e7);}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.04em;}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s ease;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq .answer{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;border-top:1px dashed var(--line);}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,#1d3b4a,#2f7285);color:#eaf4f7;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);display:grid;gap:1.2rem;align-items:center;}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#d3e6ec;margin:0;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta-form input{
+  flex:1 1 220px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c6dce3;}
+.cta-form button{border:none;}
+.form-msg{font-size:.88rem;font-weight:600;color:#ffd9bd;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#122e38;color:#c9dde4;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer p{color:#a9c3cc;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-footer a{color:#c9dde4;}
+.site-footer a:hover{color:#ffd9bd;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8ea9b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;
+}
+.to-top.show{display:grid;}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.quote{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 14px 14px 0;
+  padding:1.2rem 1.4rem;color:var(--ink-2);font-size:.96rem;box-shadow:var(--shadow);
+}
+.quote strong{color:var(--brand);}
+.two-col{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  display:flex;gap:1rem;flex-wrap:wrap;transition:box-shadow .2s ease,transform .2s ease;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.article-item .th{flex:0 0 96px;max-width:96px;}
+.article-item .th img{width:96px;height:76px;object-fit:cover;border-radius:10px;}
+.article-item .info{flex:1 1 220px;min-width:0;}
+.article-item h3{font-size:1rem;margin:.1rem 0 .3rem;}
+.article-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.badge-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.4rem;}
+
+@media (min-width:768px){
+  .nav-toggle{display:none;}
+  .main-nav{display:block;width:auto;margin-left:auto;}
+  .main-nav ul{flex-direction:row;align-items:center;gap:.3rem;margin:0;}
+  .header-inner{flex-wrap:nowrap;}
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr;}
+  .two-col{grid-template-columns:1.15fr .85fr;}
+  .cta-band{grid-template-columns:1.1fr .9fr;}
+}
+@media (min-width:1024px){
+  .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hero-inner{padding:6rem 0 5rem;}
+  .footer-grid{grid-template-columns:2.2fr 1fr 1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="动物与女人 首页">
+      <span class="logo-mark" aria-hidden="true">栖</span>
+      <span>动物与女人
+        <small>YEXI FIELD</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#guide">救助指南</a></li>
+        <li><a href="#actions">公益行动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">加入我们</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">动物与女人 · 野栖计划</span>
+        <h1>动物与女人：<em>温柔，是最坚定的守护力量</em></h1>
+        <p class="hero-lead">
+          我们走进山林、湿地、农田与城市边缘，记录女性与野生动物相遇的真实时刻。每一次救助、每一本观察笔记、每一场自然教育课，都在回答同一个问题：人与动物，如何更长久地彼此成全。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读人物故事</a>
+          <a class="btn btn-ghost" href="#guide">查看救助指南</a>
+        </div>
+        <div class="hero-stats" aria-label="数据概览">
+          <div class="stat"><b>126</b><span>位女记录者</span></div>
+          <div class="stat"><b>4,380</b><span>次野外观察</span></div>
+          <div class="stat"><b>21</b><span>处社区共护点</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于动物与女人的共生计划</h2>
+        <p>
+          “动物与女人”是一支由野生动物保护工作者、乡村女教师、兽医与摄影师共同发起的记录与行动团队。我们相信，女性在照料、观察与陪伴上的细腻经验，能够转化为更有效的保护行动，也能让更多人愿意走近野生动物，而不是只停留在屏幕前的惊叹。
+        </p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="ico" aria-hidden="true">观</span>
+          <div>
+            <h3>实地观察，不打扰</h3>
+            <p>所有记录以“不驱赶、不投喂、不触碰”为前提。我们在固定线路与固定时段开展工作，让动物保持原本的作息与路线，观察数据才真正可用。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">救</span>
+          <div>
+            <h3>科学救助，先判断再伸手</h3>
+            <p>幼鸟落地、刺猬受伤、蛇类误入农家院落——动物与女人的救助指南给出分级判断：哪些需要立刻联系专业机构，哪些只需安静离开。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">教</span>
+          <div>
+            <h3>自然教育，从村口开始</h3>
+            <p>我们在乡村小学、社区活动室与农贸市场旁开设自然课堂，用羽毛、足迹印模与声音样本，让孩子们和大人一起认识身边的野生动物。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">记</span>
+          <div>
+            <h3>女性记录者的视角</h3>
+            <p>女性记录者往往更关注动物的情绪、母幼关系与受伤后的恢复过程。这些细节构成了动物与女人故事的独特质地，也改变了公众对“猛兽”的单一想象。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">联</span>
+          <div>
+            <h3>社区共护网络</h3>
+            <p>在农田与林地交界处，我们与村民共同建立夜间巡查与警示牌制度，减少人与野猪、鹿类、小型食肉动物的意外冲突，让保护落到日常生活。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">传</span>
+          <div>
+            <h3>公开透明的传播</h3>
+            <p>我们公开发布观察记录、救助流程与经费去向，欢迎任何人核对、补充与质疑。信任是动物与女人项目能够长年走下去的基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物故事：女性与野生动物的相遇</h2>
+        <p>从护林员到兽医，从山村母亲到城市志愿者，动物与女人的故事发生在清晨六点的林道，也发生在深夜接诊的诊所里。下面五段档案均来自团队实地记录。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索人物故事</label>
+          <input id="searchInput" type="search" placeholder="搜索人物、物种或关键词…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="故事标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="救助" type="button">救助</button>
+          <button class="chip" data-tag="观察" type="button">观察</button>
+          <button class="chip" data-tag="教育" type="button">教育</button>
+          <button class="chip" data-tag="社区" type="button">社区</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的动物与女人故事，试试“救助”“湿地”或人物姓名。</p>
+
+      <div class="grid" id="storyGrid">
+        <article class="card" data-tags="救助 观察">
+          <figure>
+            <img src="https://picsum.photos/id/1025/800/500" alt="林岚在清晨的林道上记录 wounded 野鹿的活动痕迹" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">救助</span>
+            <h3>护林员林岚：守了七年的一条兽道</h3>
+            <p>林岚每天在六点前走完七公里巡护线。动物与女人的记录里，她第一次遇到那只受伤母鹿时没有靠近，而是蹲在路旁等了二十分钟，直到它自己走进灌丛。她说，救助有时是克制。</p>
+            <div class="meta"><span>林岚 · 护林员</span><span>阅读 4.2 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="86"><span aria-hidden="true">♥</span> 喜欢 <b>86</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="救助 社区">
+          <figure>
+            <img src="https://picsum.photos/id/1074/800/500" alt="乡村兽医周茉在诊所检查一只被救助的猫头鹰" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">救助</span>
+            <h3>乡村兽医周茉：给雏鸟留一盏夜灯</h3>
+            <p>周茉的工作间常年备着保温箱与记录本。她接诊过落巢的猛禽幼鸟、卡在网上的蝙蝠，也学会了判断哪些动物根本不需要人类介入。动物与女人在她的诊所里，被简化成一张张清晰的流程图。</p>
+            <div class="meta"><span>周茉 · 兽医</span><span>阅读 3.8 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="72"><span aria-hidden="true">♥</span> 喜欢 <b>72</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="教育和">
+          <figure>
+            <img src="https://picsum.photos/id/1003/800/500" alt="女教师在湿地边带领学生观察水鸟" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">教育</span>
+            <h3>自然教师苏禾：把湿地搬进教室</h3>
+            <p>苏禾把望远镜、羽毛样本和足印拓片装进一只旧行李箱，带到村小讲台。动物与女人的自然课堂从不要求孩子记住学名，只要求他们先学会安静站立三分钟，听水鸟起飞的声音。</p>
+            <div class="meta"><span>苏禾 · 自然教师</span><span>阅读 2.9 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="54"><span aria-hidden="true">♥</span> 喜欢 <b>54</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="观察">
+          <figure>
+            <img src="https://picsum.photos/id/1062/800/500" alt="摄影师在黄昏时分用长焦镜头拍摄湿地鸟类" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">观察</span>
+            <h3>摄影师许知：等一只水鸟的十七天</h3>
+            <p>许知在芦苇荡边搭了简易隐蔽棚，连续十七天记录同一对繁殖期水鸟的育雏过程。动物与女人的影像不为猎奇，她坚持把巢位坐标隐去，只留下行为与光线。</p>
+            <div class="meta"><span>许知 · 摄影</span><span>阅读 2.4 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="61"><span aria-hidden="true">♥</span> 喜欢 <b>61</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区 观察">
+          <figure>
+            <img src="https://picsum.photos/id/1050/800/500" alt="村民在农田边设置提示牌提醒注意野生动物出没" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">社区</span>
+            <h3>菜农陈姨：和野猪谈了一份“夜间协议”</h3>
+            <p>陈姨的菜地被野猪光顾过三次后，她在动物与女人团队的帮助下装上感应灯与围栏，并参与夜间巡查。她如今是村里最会讲野猪习性的人，也成了邻里之间的调解者。</p>
+            <div class="meta"><span>陈姨 · 菜农</span><span>阅读 2.1 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="47"><span aria-hidden="true">♥</span> 喜欢 <b>47</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="tint-alt">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="section-head">
+            <h2>观察笔记：把看见的写下来</h2>
+            <p>动物与女人的观察笔记以季节为轴，记录动物行为、栖息地变化与人类活动的相互影响。下面节选四则近期笔记，供关注自然的朋友参考。</p>
+          </div>
+          <div class="article-list">
+            <article class="article-item">
+              <figure class="th"><img src="https://picsum.photos/id/1018/200/160" alt="秋季林间小鹿站在落叶地面上" width="200" height="160" loading="lazy"></figure>
+              <div class="info">
+                <div class="badge-row"><span class="tag">秋季</span><span class="tag">鹿类</span></div>
+                <h3>林缘地带的夜间活动高峰提前了</h3>
+                <p>连续三周的红外记录显示，鹿类在傍晚五点后开始进入林缘觅食，比去年同期提前约四十分钟。我们推测与白天游客密度增加有关，已在两处路口增设提示。</p>
+              </div>
+            </article>
+            <article class="article-item">
+              <figure class="th"><img src="https://picsum.photos/id/1039/200/160" alt="清晨水面上游动的水鸟与倒影" width="200" height="160" loading="lazy"></figure>
+              <div class="info">
+                <div class="badge-row"><span class="tag">湿地</span><span class="tag">水鸟</span></div>
+                <h3>芦苇带收缩后的鸟类分布变化</h3>
+                <p>今年芦苇带面积缩减约一成，动物与女人志愿者在四个样点完成同步计数，发现涉禽比例上升、游禽比例下降，说明浅水区结构正在发生改变。</p>
+              </div>
+            </article>
+            <article class="article-item">
+              <figure class="th"><img src="https://picsum.photos/id/1076/200/160" alt="城市边缘的灌木丛与夜行动物痕迹" width="200" height="160" loading="lazy"></figure>
+              <div class="info">
+                <div class="badge-row"><span class="tag">城市</span><span class="tag">夜行</span></div>
+                <h3>小区后山的刺猬通道</h3>
+                <p>居民反映刺猬频繁穿越小区围墙，我们在围栏下方发现三处通行缺口。动物与女人志愿者与物业协商后，采用缓坡跨沟的方式改造，减少个体受伤。</p>
+              </div>
+            </article>
+            <article class="article-item">
+              <figure class="th"><img src="https://picsum.photos/id/1057/200/160" alt="山坡上的松林与一只停留的猛禽" width="200" height="160" loading="lazy"></figure>
+              <div class="info">
+                <div class="badge-row"><span class="tag">山地</span><span class="tag">猛禽</span></div>
+                <h3>一座输电塔与三只隼的繁殖季</h3>
+                <p>塔上的巢位连续三年被使用。动物与女人记录者逐日拍摄并记录亲鸟猎食频率，建议电力部门在繁殖季暂停塔下作业，保留这段难得的观察窗口。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside aria-labelledby="quoteTitle">
+          <h3 id="quoteTitle">记录者的手记</h3>
+          <blockquote class="quote">
+            <p><strong>“动物与女人之间没有驯服，只有彼此让出的那一步。”</strong></p>
+            <p>我们常常在路线尽头遇见同一只赤狐。它从不靠近，也不逃走，听完脚步声，抬头看一眼，然后继续走它的路。七年里，这条兽道没有变短，反而更完整了。</p>
+            <p style="margin-bottom:0">—— 林岚，巡护记录第七卷</p>
+          </blockquote>
+          <h3 style="margin-top:1.6rem">怎么读一篇野生动物观察笔记</h3>
+          <p>先看时间与天气，再看数量、距离与行为。动物与女人的笔记尽量不使用“可爱”“凶猛”这类判断词，只写清楚它在哪里、在做什么、为什么可能这样做。</p>
+          <p>如果你也在身边记录过动物行为，欢迎通过投稿入口分享。真实的现场描述，比任何转述都更有价值。</p>
+          <a class="btn btn-primary" href="#join" style="margin-top:.4rem">提交我的观察</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>动物与女人救助指南：遇到野生动物怎么办</h2>
+        <p>救助不是把动物抱回家。绝大多数“落单”的幼兽与幼鸟，都有母亲在附近等待。动物与女人整理了一套简洁的处理顺序，帮助你在野外与城市边缘做出更稳妥的选择。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="ico" aria-hidden="true">1</span>
+          <div>
+            <h3>先停三分钟，判断是否真的需要帮助</h3>
+            <p>幼鸟在地上、幼兽躲在草里、蛇在墙角晒太阳，这些多数不构成紧急情况。站在安全距离外观察，确认是否有外伤、是否被缠住、是否长时间无人照料。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">2</span>
+          <div>
+            <h3>联系专业机构，不要先生存救助冲动</h3>
+            <p>记录位置、时间与动物状态，拨打当地野生动物主管部门或救助站电话。动物与女人建议提前把号码存进手机，避免慌乱中反复查找。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">3</span>
+          <div>
+            <h3>不投喂、不驱赶、不围堵</h3>
+            <p>给动物留出退路，关闭闪光灯，牵好宠物犬。动物与女人观察到，人群围堵会显著增加应激伤害，很多个体即使被救下也难以康复。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">4</span>
+          <div>
+            <h3>必须转移时的最小干预</h3>
+            <p>若动物位于道路中央或危险工地，可在确认安全后引导至最近遮蔽处，使用透气纸箱临时安置，并尽快交接。避免徒手接触，尤其注意蛇类与小型食肉动物。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">5</span>
+          <div>
+            <h3>救助之后：放归前的复查</h3>
+            <p>受伤个体需由专业兽医评估运动、觅食与避敌能力。动物与女人联合救助站建立了放归前检查表，任何一项不通过都不建议贸然放归。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <span class="ico" aria-hidden="true">6</span>
+          <div>
+            <h3>把经验留下来</h3>
+            <p>每一次救助都值得记录：物种、原因、处理方式与后续结果。这些记录会汇总进动物与女人公开档案，帮助后来的人少走弯路。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="actions" class="tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>公益行动与年度进展</h2>
+        <p>动物与女人的工作围绕三条线展开：栖息地共护、社区教育与公众科普。以下为 2026 年度主要节点的梳理。</p>
+      </div>
+      <div class="two-col">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-03">2026 年 3 月</time>
+            <h3>春季水鸟同步计数启动</h3>
+            <p>在四处湿地样点完成 12 轮同步计数，志愿者以女性为主，形成动物与女人春季鸟类行为数据集。</p>
+          </li>
+          <li>
+            <time datetime="2026-06">2026 年 6 月</time>
+            <h3>社区共护点增至 21 处</h3>
+            <p>新增农田与林缘交界地带的夜间巡查点，配备感应灯、警示牌与简易急救包，降低人兽冲突风险。</p>
+          </li>
+          <li>
+            <time datetime="2026-09">2026 年 9 月</time>
+            <h3>自然教育课程走进 34 所学校</h3>
+            <p>动物与女人讲师团累计授课 126 节，覆盖乡村与城市小学，课程以“三分钟安静观察”为开场。</p>
+          </li>
+          <li>
+            <time datetime="2026-11">2026 年 11 月</time>
+            <h3>公开档案系统上线</h3>
+            <p>观察笔记、救助流程与经费明细在网站公开，支持按物种、季节与地区检索，任何人都可以提交补充。</p>
+          </li>
+        </ol>
+        <div>
+          <h3>参与方式</h3>
+          <p>我们欢迎不同背景的人加入：会写、会拍、会开车、会与村民打交道，都算能力。动物与女人提供线上基础培训与线下带教，新手可先从记录与整理资料做起。</p>
+          <p><strong>志愿者日常：</strong>每月一次巡护或社区探访，提交一份观察笔记；协助维护共护点物资；在自然课堂中担任助教。</p>
+          <p><strong>支持方式：</strong>关注与转发同样重要，但请隐去动物巢位与繁殖地坐标，避免围观造成二次干扰。</p>
+          <p><strong>合作方向：</strong>学校自然课程、乡村共护网络、救助站流程优化、影像与文本档案整理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于动物与女人项目、野生动物遇到时的处理、以及参与方式的高频问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>为什么这个项目叫“动物与女人”？</summary>
+          <div class="answer">因为我们想让日常照护、观察与陪伴的经验被看见。动物与女人的组合并不意味着排他，而是强调一种更耐心、更长久的工作方式，欢迎所有性别认同的人参与。</div>
+        </details>
+        <details>
+          <summary>在路边捡到雏鸟，可以带回家养吗？</summary>
+          <div class="answer">不建议。多数雏鸟并未被遗弃，亲鸟就在附近。动物与女人建议先退到十米外观察半小时，确认有外伤再联系专业救助站。人工饲养的野鸟很难重新适应野外，也涉及法律风险。</div>
+        </details>
+        <details>
+          <summary>遇到受伤的蛇，应该怎么处理？</summary>
+          <div class="answer">保持两米以上距离，不要用棍棒驱赶或徒手抓捕。可以拍摄清晰照片并记录位置，联系当地救助机构。动物与女人提醒，蛇类在受惊时攻击性上升，绕行通常是最安全的选择。</div>
+        </details>
+        <details>
+          <summary>我们的观察笔记会公开动物位置吗？</summary>
+          <div class="answer">不会公开精确坐标。动物与女人档案只保留大致的生境类型与行政区范围，涉及巢位、繁殖地、水鸟聚集区的信息一律做模糊处理。</div>
+        </details>
+        <details>
+          <summary>没有专业背景，可以成为志愿者吗？</summary>
+          <div class="answer">可以。我们更看重持续性与守规矩。新人先参加线上入门培训，了解观察伦理与安全要点，再跟随带队记录者参与一次实地活动。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅动物与女人观察通讯</h2>
+          <p>每月一封，包含近期观察笔记、救助指南更新与社区行动招募。我们希望把关于动物与女人最真实的现场，安静地送到你手里。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅通讯</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>动物与女人 · 野栖计划</h3>
+        <p>以女性记录者的视角，持续观察并守护野生动物。我们相信克制、专业与耐心的力量，也相信每一个愿意慢下来的人，都能成为动物与女人共生故事的一部分。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#notes">观察笔记</a></li>
+          <li><a href="#guide">救助指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#actions">公益行动</a></li>
+          <li><a href="#join">订阅通讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@yexi-animal-woman.example</li>
+          <li>工作时间：周一至周五 9:30—18:00</li>
+          <li>通讯地址：山林路 26 号野栖工作站</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 动物与女人 野栖计划 · 保留所有权利</span>
+      <span>记录动物与女人的真实相遇，让守护更有耐心。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "动物与女人 野栖计划",
+      "alternateName": "YEXI FIELD",
+      "url": "https://www.yexi-animal-woman.example/",
+      "description": "动物与女人是一支记录并守护野生动物的公益团队，由护林员、兽医、自然教师与摄影师共同发起。",
+      "email": "hello@yexi-animal-woman.example",
+      "foundingDate": "2019"
+    },
+    {
+      "@type": "WebSite",
+      "name": "动物与女人",
+      "url": "https://www.yexi-animal-woman.example/",
+      "description": "动物与女人：野生动物守护者记录女性与动物的相处故事，提供救助指南、观察笔记与自然教育课程。",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth < 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '感谢你的喜欢，记录者会看到' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if (!ok) {
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期动物与女人观察通讯将发送至你的邮箱。';
+    toast('订阅成功，感谢关注');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
